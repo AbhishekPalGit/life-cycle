@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JioBlackRock Life Cycle Fund 2056 | NFO</title>
+<style>
+:root{--navy:#020530;--purple:#5c0fb8;--violet:#7a2fd0;--pink:#c35bc9;--blue:#2a88c4;--gold:#c9a25a;--cream:#fdf1e3;--lav:#efe6fb;--ink:#0d0f2b;--grey:#5b5e74}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Calibri,"Segoe UI",Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.5}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:auto;padding:0 24px}
+section{padding:80px 0}
+.cream{background:var(--cream)}
+.navyb{background:var(--navy);color:#fff}
+h2{font-size:38px;line-height:1.15;margin-bottom:12px}
+h2 em{font-style:normal;color:var(--purple)}
+.navyb h2 em{color:var(--gold)}
+.sub{color:var(--grey);font-size:18px;margin-bottom:40px;max-width:760px}
+.navyb .sub{color:#b9bbd6}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--purple);background:var(--lav);padding:5px 14px;border-radius:30px;margin-bottom:14px}
+.navyb .tag{background:rgba(201,162,90,.15);color:var(--gold)}
+.note{font-size:11.5px;color:#777;margin-top:24px}
+.navyb .note{color:#8c8fb0}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 28px;border-radius:40px;font-weight:700;font-size:15px;cursor:pointer;border:0;transition:.25s}
+.btn-gold{background:var(--gold);color:#fff}.btn-gold:hover{background:#b48c45;transform:translateY(-2px)}
+.btn-line{border:2px solid #fff;color:#fff;background:transparent}.btn-line:hover{background:#fff;color:var(--navy)}
+.card{background:#fff;border-radius:18px;padding:26px;box-shadow:0 6px 24px rgba(40,10,90,.07)}
+.grid{display:grid;gap:22px}
+.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}.g5{grid-template-columns:repeat(5,1fr)}
+@media(max-width:900px){.g2,.g3,.g4,.g5{grid-template-columns:1fr}h2{font-size:30px}}
+.reveal{opacity:0;transform:translateY(30px);transition:.8s ease}
+.reveal.in{opacity:1;transform:none}
+header{position:sticky;top:0;z-index:50;background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.06)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px}
+.logo .jio{width:38px;height:38px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#f3d49b,var(--gold));color:#fff;display:grid;place-items:center;font-size:14px;font-style:italic}
+.logo span.bar{width:1px;height:28px;background:#ccc}
+nav a{margin:0 14px;font-size:15px;color:#333}nav a:hover{color:var(--purple)}
+@media(max-width:900px){nav{display:none}}
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden;padding:60px 0 90px}
+.dots{position:absolute;right:0;top:0;bottom:0;width:240px;background-image:radial-gradient(var(--purple) 4px,transparent 5px),radial-gradient(var(--gold) 4px,transparent 5px),radial-gradient(var(--blue) 4px,transparent 5px);background-size:36px 36px;background-position:0 0,12px 12px,24px 24px;opacity:.45}
+.hero .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center;position:relative}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.dots{display:none}}
+.nfo-badge{display:inline-block;background:var(--gold);color:var(--navy);font-weight:800;font-size:13px;padding:5px 14px;border-radius:20px;letter-spacing:1px}
+.hero h1{font-size:52px;font-weight:400;line-height:1.08;margin:18px 0 6px}
+.hero h1 b{display:block;font-weight:800;background:linear-gradient(90deg,#fff,#e6cf9f);-webkit-background-clip:text;color:transparent}
+.hero .type{font-size:13px;color:#b9bbd6;max-width:480px}
+.hero .tagline{font-size:26px;color:var(--gold);font-weight:700;margin:20px 0}
+.dates{display:flex;gap:10px;margin-bottom:16px;flex-wrap:wrap}
+.dates div{border:1px solid rgba(201,162,90,.6);border-radius:12px;padding:8px 16px}
+.dates small{display:block;font-size:10px;letter-spacing:1.5px;color:#b9bbd6}
+.dates b{color:#fff;font-size:17px}
+.count{display:flex;gap:10px;margin:8px 0 26px}
+.count div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:12px;padding:10px 14px;text-align:center;min-width:72px}
+.count b{display:block;font-size:30px;color:var(--gold)}
+.count small{font-size:10px;letter-spacing:1.5px;color:#b9bbd6}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+.bgflight{position:absolute;left:28%;top:-10px;width:52%;opacity:.28;pointer-events:none;z-index:0}
+.hero .wrap>div{position:relative;z-index:1}
+@media(max-width:900px){.bgflight{display:none}}
+#plane{offset-path:path("M30 60 C 180 50, 300 90, 420 200 S 560 330, 600 340");animation:fly 7s ease-in-out infinite;offset-rotate:auto}
+@keyframes fly{0%{offset-distance:0%}85%,100%{offset-distance:100%}}
+.dash{stroke-dasharray:8 8;animation:dash 2s linear infinite}@keyframes dash{to{stroke-dashoffset:-32}}
+.lead{background:#fff;color:var(--ink);border-radius:20px;padding:28px 28px 22px;box-shadow:0 22px 55px rgba(0,0,0,.4);width:100%;max-width:430px;justify-self:end;position:relative;z-index:3;scroll-margin-top:90px}
+@media(max-width:900px){.lead{justify-self:stretch;max-width:none}}
+.lead::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;border-radius:20px 20px 0 0;background:linear-gradient(90deg,var(--purple),var(--pink),var(--blue))}
+.lead .req{font-size:11.5px;color:#888;text-align:right}
+.lead h3{font-size:21px;color:var(--purple);text-align:center;margin:6px 0 2px;letter-spacing:.3px}
+.lead .lsub{text-align:center;font-size:13px;color:var(--grey)}
+.fld{margin-top:16px;position:relative}
+.fld label{font-size:12px;font-weight:700;color:var(--grey);letter-spacing:.4px}
+.fld input{width:100%;border:0;border-bottom:2px solid #ddd;padding:9px 30px 9px 2px;font-size:16px;outline:none;transition:.2s;font-family:inherit;background:transparent;color:var(--ink)}
+.fld input:focus{border-color:var(--purple)}
+.fld.err input{border-color:#d93025}.fld.ok input{border-color:#2e8b3a}
+.fld .msg{font-size:11.5px;color:#d93025;min-height:16px;display:block}
+.fld .tick{position:absolute;right:4px;top:30px;font-size:16px;color:#2e8b3a;display:none}
+.fld.ok .tick{display:block}
+.fld .stat{font-size:12px;color:var(--purple);min-height:16px;display:block}
+.fld input[readonly]{color:#555}
+.edit{position:absolute;right:0;top:0;font-size:12px;color:var(--purple);font-weight:700;cursor:pointer;display:none;background:none;border:0}
+.step{display:none}.step.show{display:block;animation:fadeIn .45s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.welcome{background:var(--lav);color:var(--purple);border-radius:10px;padding:10px 12px;font-size:13px;margin-top:14px}
+.otp{display:flex;gap:8px;margin-top:8px;justify-content:space-between}
+.otp input{width:46px;height:52px;text-align:center;font-size:22px;font-weight:700;border:2px solid #ddd;border-radius:10px;outline:none;font-family:inherit;transition:.2s}
+.otp input:focus{border-color:var(--purple);box-shadow:0 0 0 3px rgba(92,15,184,.12)}
+.otp.err input{border-color:#d93025}
+.rsnd{font-size:12.5px;margin-top:8px;display:flex;justify-content:space-between;color:var(--grey)}
+.rsnd button{border:0;background:none;color:var(--purple);font-weight:700;cursor:pointer;font-family:inherit}
+.rsnd button:disabled{color:#aaa;cursor:default}
+.cta{width:100%;margin-top:20px;padding:14px;border:0;border-radius:40px;font-weight:800;font-size:16px;letter-spacing:.5px;background:#c7c7cf;color:#fff;cursor:not-allowed;transition:.25s;font-family:inherit}
+.cta.on{background:var(--gold);cursor:pointer}.cta.on:hover{background:#b48c45}
+.tnc{font-size:11.5px;color:var(--grey);margin-top:12px;text-align:center;line-height:1.45}
+.tnc a{color:var(--purple);text-decoration:underline}
+.spin{display:inline-block;width:13px;height:13px;border:2px solid #d9c8f3;border-top-color:var(--purple);border-radius:50%;animation:sp 1s linear infinite;vertical-align:-2px;margin-right:6px}
+@keyframes sp{to{transform:rotate(360deg)}}
+.done{text-align:center;padding:20px 0 6px}
+.done .ok{width:70px;height:70px;border-radius:50%;background:#2e8b3a;color:#fff;font-size:36px;display:grid;place-items:center;margin:0 auto 12px;animation:pop .5s}
+@keyframes pop{0%{transform:scale(0)}80%{transform:scale(1.15)}}
+.stepper{display:flex;justify-content:center;gap:6px;margin-top:10px}
+.stepper i{width:26px;height:5px;border-radius:4px;background:#e3e3ea;transition:.3s}.stepper i.on{background:var(--purple)}
+.facts{margin-top:-46px;position:relative;z-index:5}
+.facts .grid{grid-template-columns:repeat(6,1fr);gap:0;background:#fff;border-radius:20px;box-shadow:0 12px 40px rgba(40,10,90,.15);overflow:hidden}
+.facts .f{padding:22px 16px;text-align:center;border-right:1px solid #eee}
+.facts .f:last-child{border:0}
+.facts .ic{width:46px;height:46px;border-radius:50%;margin:0 auto 8px;display:grid;place-items:center;color:#fff;font-size:20px}
+.facts b{display:block;font-size:20px;color:var(--purple)}
+.facts span{font-size:13px;color:var(--grey)}
+@media(max-width:900px){.facts .grid{grid-template-columns:repeat(2,1fr)}}
+.tl{display:flex;margin-top:20px}
+.tl .st{flex:1;padding:22px 30px 22px 34px;color:#fff;clip-path:polygon(0 0,94% 0,100% 50%,94% 100%,0 100%,6% 50%);margin-left:-14px;transition:.3s;cursor:default}
+.tl .st:first-child{clip-path:polygon(0 0,94% 0,100% 50%,94% 100%,0 100%);margin-left:0}
+.tl .st:hover{transform:translateY(-6px)}
+.tl h4{font-size:20px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chips i{font-style:normal;background:rgba(255,255,255,.18);padding:4px 12px;border-radius:20px;font-size:13px}
+@media(max-width:900px){.tl{flex-direction:column}.tl .st{clip-path:none!important;margin:0 0 8px}}
+.gbar{background:var(--gold);color:#fff;border-radius:8px;padding:14px 18px;font-size:18px;margin-bottom:28px}
+.early{display:grid;grid-template-columns:1fr 50px 1fr 50px 1fr;align-items:stretch}
+.chev{text-align:center;font-size:60px;line-height:1;color:var(--gold);font-weight:700;padding-top:46px;border-left:1px solid #d9c6a0}
+.ec{padding:0 10px}
+.eh{display:flex;gap:18px;align-items:center;margin-bottom:18px}
+.av{width:100px;height:100px;border-radius:50%;background:var(--c);flex:none;overflow:hidden;box-shadow:0 0 0 4px #fff,0 6px 18px rgba(0,0,0,.12)}
+.av svg{width:100%;height:100%;display:block}
+.et{display:block;font-size:21px;font-weight:600;color:var(--c);margin-bottom:6px}
+.eh span{font-size:15px}
+.etab{width:100%;border-collapse:separate;border-spacing:0;border:1px solid var(--gold);border-radius:12px;overflow:hidden;background:#fff;font-size:15px}
+.etab td{padding:9px 12px;border-bottom:1px solid #e6d3b3}
+.etab td:first-child{border-right:1px solid #e6d3b3;width:58%}
+.etab tr:last-child td{border-bottom:0}
+.etab tr.hl td{color:var(--c)}
+.eg{font-size:15px;margin:6px 0 18px}
+.ev{display:flex;justify-content:space-between;align-items:baseline}
+.ev b:first-child{font-size:24px;color:var(--c)}
+.ev b:last-child{font-size:17px}
+.eb{height:14px;border-radius:10px;overflow:hidden;margin:8px 0 14px}
+.eb i{display:block;height:100%;width:0;background:var(--c);border-radius:10px;transition:1.6s ease}
+.ebox{border:1px solid var(--gold);border-radius:10px;background:#fff;padding:10px 14px;font-size:15px}
+@media(max-width:900px){.early{grid-template-columns:1fr}.chev{border:0;transform:rotate(90deg);padding:0;margin:10px 0}}
+.toggle{display:inline-flex;background:var(--lav);border-radius:40px;padding:5px;margin-bottom:28px}
+.toggle button{border:0;background:transparent;padding:11px 26px;border-radius:40px;font-weight:700;font-size:15px;cursor:pointer;color:var(--purple)}
+.toggle button.act{background:var(--purple);color:#fff}
+.cmp .rowc{display:grid;grid-template-columns:200px 1fr;gap:18px;align-items:center;margin-bottom:14px}
+.cmp .lbl{font-weight:800;color:var(--purple);font-size:18px}
+.cmp .val{background:#fff;border-radius:14px;padding:18px 22px;display:flex;gap:14px;align-items:center;border:2px solid transparent;transition:.35s;font-size:16px}
+.cmp .val .mk{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:#fff;flex:none;font-weight:800}
+.cmp.diy .val{color:#666}.cmp.diy .mk{background:#4a2b7a}
+.cmp.lcf .val{border-color:var(--purple);font-weight:700}.cmp.lcf .mk{background:var(--purple)}
+.gp{display:grid;grid-template-columns:1.25fr 1fr;gap:30px}
+@media(max-width:900px){.gp{grid-template-columns:1fr}}
+input[type=range]{width:100%;accent-color:var(--gold);height:6px}
+.yr{font-size:64px;font-weight:800;color:var(--gold);line-height:1}
+.bandrow{margin:18px 0}
+.bandrow .t{display:flex;justify-content:space-between;font-size:15px;margin-bottom:6px}
+.track{position:relative;height:26px;background:rgba(255,255,255,.08);border-radius:14px}
+.track i{position:absolute;top:0;bottom:0;border-radius:14px;transition:.6s ease}
+.scale{display:flex;justify-content:space-between;font-size:11px;color:#8c8fb0;margin-top:4px}
+.gtable{width:100%;border-collapse:separate;border-spacing:0 6px;font-size:14px}
+.gtable th{font-size:12px;color:#b9bbd6;text-align:left;padding:4px 10px;font-weight:600}
+.gtable td{padding:10px;background:rgba(255,255,255,.05)}
+.gtable tr td:first-child{border-radius:10px 0 0 10px}.gtable tr td:last-child{border-radius:0 10px 10px 0}
+.gtable tr.hl td{background:rgba(201,162,90,.25);color:#fff;font-weight:700}
+.agecalc{background:rgba(255,255,255,.06);border-radius:16px;padding:22px;margin-top:22px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.agecalc input{width:90px;padding:10px;border-radius:10px;border:0;font-size:20px;font-weight:700;text-align:center}
+.agecalc .out{font-size:20px}.agecalc .out b{color:var(--gold);font-size:30px}
+.asset{text-align:center;transition:.3s}
+.asset:hover{transform:translateY(-8px);box-shadow:0 16px 36px rgba(40,10,90,.15)}
+.asset .ic{width:70px;height:70px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;color:#fff;font-size:30px}
+.asset h4{font-size:21px}.asset h5{font-size:15px;margin:4px 0 10px}
+.asset p{font-size:14px;color:var(--grey)}
+.banner{background:var(--navy);color:#fff;text-align:center;padding:20px;border-radius:14px;font-size:20px;font-weight:700;margin-top:26px}
+.proc{display:grid;grid-template-columns:1fr 50px 1.6fr 50px 1fr;align-items:stretch}
+.proc .arr{display:grid;place-items:center;font-size:34px;color:var(--purple)}
+.proc .p1{background:var(--purple);color:#fff;border-radius:18px;padding:30px}
+.proc .p3{background:var(--lav);border-radius:18px;padding:30px}
+.proc .p3 h3{color:var(--purple)}
+.proc small{font-weight:800;opacity:.7}
+.proc h3{font-size:26px;margin:6px 0 10px;line-height:1.15}
+.ac{display:grid;grid-template-columns:120px 1fr;gap:16px;background:#fff;border-radius:14px;padding:16px;margin-bottom:12px;align-items:center;box-shadow:0 4px 14px rgba(40,10,90,.08)}
+.ac b.k{border-radius:10px;padding:14px;text-align:center;font-size:17px}
+.ac h5{color:var(--purple);font-size:16px}.ac p{font-size:13.5px;color:var(--grey)}
+@media(max-width:900px){.proc{grid-template-columns:1fr}.proc .arr{transform:rotate(90deg)}}
+.br .num{font-size:46px;font-weight:800;color:var(--gold);line-height:1}
+.br .card{background:rgba(255,255,255,.06);color:#fff;border:1px solid rgba(255,255,255,.12);box-shadow:none}
+.br .card p{color:#c9cbe3;font-size:14px;margin-top:6px}
+.steps3{display:flex;gap:16px;margin-top:22px;flex-wrap:wrap}
+.steps3 div{flex:1;min-width:200px;background:rgba(255,255,255,.06);border-radius:14px;padding:18px}
+.steps3 b.n{width:30px;height:30px;border-radius:50%;display:inline-grid;place-items:center;margin-right:8px;color:#fff}
+.sd{display:grid;grid-template-columns:220px 1fr;gap:0;border:2px solid var(--c);border-radius:14px;margin-bottom:12px;background:#fff;overflow:hidden;align-items:center}
+.sd>b{background:var(--c);color:#fff;padding:18px;height:100%;display:flex;align-items:center}
+.sd>span{padding:16px 22px;font-size:16px}
+@media(max-width:700px){.sd{grid-template-columns:1fr}}
+.fm{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.fm div{display:flex;align-items:center;gap:10px;background:var(--lav);padding:8px 16px 8px 8px;border-radius:40px;font-weight:700;font-size:14px}
+.fm i{width:34px;height:34px;border-radius:50%;background:var(--purple);color:#fff;display:grid;place-items:center;font-style:normal;font-size:13px}
+.rm{text-align:center}
+.rm h4{font-size:22px;font-weight:400}
+.rm svg{max-width:560px;width:100%}
+.rm p{font-size:17px}
+.faq details{background:#fff;border-radius:14px;margin-bottom:12px;padding:18px 22px;box-shadow:0 4px 14px rgba(40,10,90,.06)}
+.faq summary{font-weight:700;font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+.faq summary::after{content:"+";color:var(--purple);font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin-top:10px;color:var(--grey)}
+footer{background:var(--navy);color:#9a9cbc;font-size:12.5px;padding:40px 0 100px}
+footer b{color:#fff}
+.sticky{position:fixed;bottom:0;left:0;right:0;background:var(--navy);color:#fff;z-index:60;transform:translateY(100%);transition:.4s;box-shadow:0 -6px 20px rgba(0,0,0,.2)}
+.sticky.show{transform:none}
+.sticky .wrap{display:flex;justify-content:space-between;align-items:center;padding:12px 24px;gap:12px;flex-wrap:wrap}
+.tbc{background:#ffe9a8;color:#7a5200;font-weight:700;padding:0 6px;border-radius:4px;font-size:.85em}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <div class="logo"><div class="jio">Jio</div><span class="bar"></span>BlackRock</div>
+  <nav><a href="#why">Why Life Cycle</a><a href="#glide">Glide path</a><a href="#assets">About the fund</a><a href="#details">Scheme details</a><a href="#faq">FAQs</a></nav>
+  <a class="btn btn-gold" href="#lead">Invest in NFO →</a>
+</div></header>
+
+<section class="hero">
+  <div class="dots"></div>
+  <div class="wrap">
+    <svg class="bgflight" viewBox="0 0 640 400" aria-hidden="true">
+      <defs><linearGradient id="gpg" x1="0" x2="1"><stop offset="0" stop-color="#7a2fd0"/><stop offset=".55" stop-color="#c35bc9"/><stop offset="1" stop-color="#2a88c4"/></linearGradient></defs>
+      <path d="M30 60 C 180 50, 300 90, 420 200 S 560 330, 600 340" stroke="url(#gpg)" stroke-width="5" fill="none" class="dash"/>
+      <circle cx="30" cy="60" r="8" fill="#7a2fd0"/><circle cx="600" cy="340" r="9" fill="#c9a25a"/>
+      <g id="plane"><path d="M-18 -4 L12 -4 L22 0 L12 4 L-18 4 Z M-4 -4 L-12 -18 L-6 -18 L6 -4 Z M-4 4 L-12 18 L-6 18 L6 4 Z M-18 -4 L-22 -10 L-17 -10 L-12 -4 Z" fill="#fff"/></g>
+    </svg>
+    <div>
+      <span class="nfo-badge">NFO</span>
+      <h1>JioBlackRock<b>Life Cycle Fund 2056</b></h1>
+      <p class="type">(An open ended fund with attributes of pre-determined maturity and glide path for goal based investing)</p>
+      <p class="tagline">Badalte waqt ke saath, badalta portfolio</p>
+      <div class="dates"><div><small>NFO OPENS</small><b>9 Dec 2026</b></div><div><small>NFO CLOSES</small><b>23 Dec 2026</b></div></div>
+      <p style="font-size:13px;letter-spacing:2px;color:#b9bbd6" id="cdLabel">NFO OPENS IN</p>
+      <div class="count"><div><b id="cd">--</b><small>DAYS</small></div><div><b id="ch">--</b><small>HRS</small></div><div><b id="cm">--</b><small>MIN</small></div><div><b id="cs">--</b><small>SEC</small></div></div>
+      <div class="ctas"><a class="btn btn-line" href="#glide">See how it works</a></div>
+      <p style="font-size:12px;color:#b9bbd6;margin-top:16px">₹10 per unit during the new fund offer. After the offer, prices are based on NAV.</p>
+    </div>
+    <form class="lead" id="lead" novalidate autocomplete="off">
+      <div class="req">*PAN is mandatory for investment</div>
+      <h3>INVEST IN THE NFO NOW</h3>
+      <p class="lsub">JioBlackRock Life Cycle Fund 2056</p>
+      <div class="stepper"><i class="on" id="s1"></i><i id="s2"></i><i id="s3"></i></div>
+      <div id="formBody">
+        <div class="fld" id="fPan"><label for="pan">PAN NO *</label><button type="button" class="edit" id="editPan">Change</button>
+          <input id="pan" maxlength="10" placeholder="Enter PAN" autocapitalize="characters"><span class="tick">✓</span><span class="msg"></span><span class="stat" id="panStat"></span></div>
+        <div class="step" id="stepOtp"><div class="welcome" id="otpInfo"></div>
+          <div class="fld" style="margin-top:12px"><label>ENTER OTP *</label><div class="otp" id="otp"></div><span class="msg" id="otpMsg"></span>
+            <div class="rsnd"><span id="otpTimer"></span><button type="button" id="resend" disabled>Resend OTP</button></div></div></div>
+        <div class="step" id="stepNew">
+          <div class="welcome">👋 Looks like you’re new to JioBlackRock. Tell us a little about yourself.</div>
+          <div class="fld" id="fName"><label for="nm">FULL NAME (as per PAN) *</label><input id="nm" placeholder="Enter full name"><span class="tick">✓</span><span class="msg"></span></div>
+          <div class="fld" id="fEmail"><label for="em">EMAIL ID *</label><input id="em" type="email" placeholder="you@example.com"><span class="tick">✓</span><span class="msg"></span></div>
+          <div class="fld" id="fMob"><label for="mb">MOBILE NUMBER *</label><input id="mb" maxlength="10" inputmode="numeric" placeholder="10-digit mobile number"><span class="tick">✓</span><span class="msg"></span></div>
+        </div>
+      </div>
+      <div class="step" id="stepDone"><div class="done"><div class="ok">✓</div><h3 style="color:#2e8b3a">You’re verified!</h3><p style="font-size:14px;color:var(--grey);margin-top:6px">Taking you to complete your NFO investment…</p></div></div>
+      <button type="submit" class="cta" id="cta" disabled>CONTINUE</button>
+      <p class="tnc" id="tnc">By clicking Continue, I accept the <a href="#" target="_blank">Terms &amp; Conditions</a> and authorise JioBlackRock to contact me via call, SMS, email or WhatsApp.</p>
+    </form>
+  </div>
+</section>
+
+<div class="facts"><div class="wrap"><div class="grid">
+  <div class="f"><div class="ic" style="background:var(--purple)">🎯</div><b>2056</b><span>Target maturity year</span></div>
+  <div class="f"><div class="ic" style="background:var(--pink)">₹</div><b>₹500</b><span>Minimum lump sum / SIP</span></div>
+  <div class="f"><div class="ic" style="background:var(--blue)">🗓️</div><b>9–23 Dec</b><span>NFO period, 2026</span></div>
+  <div class="f"><div class="ic" style="background:var(--gold)">🔓</div><b>No lock-in</b><span>Redeem any business day</span></div>
+  <div class="f"><div class="ic" style="background:var(--navy)">⏳</div><b>Nil</b><span>Exit load after 3 years</span></div>
+  <div class="f"><div class="ic" style="background:var(--violet)">🔄</div><b>Auto</b><span>Glide path rebalancing</span></div>
+</div></div></div>
+
+<section id="why"><div class="wrap reveal">
+  <span class="tag">Life stages</span>
+  <h2>Your life has many milestones. <em>Your every goal needs one clear plan.</em></h2>
+  <p class="sub">Most of us are saving for several goals at once. Some are a few years away, some need a bit longer, and some are decades ahead.</p>
+  <div class="tl">
+    <div class="st" style="background:var(--purple)"><h4>STARTING OUT</h4><p>Build habits and enjoy early milestones</p><div class="chips"><i>🚗 Purchase a car</i><i>✈️ Foreign trip</i><i>💍 A special milestone</i></div></div>
+    <div class="st" style="background:var(--pink)"><h4>BUILDING YOUR LIFE</h4><p>Balance family, home and career goals</p><div class="chips"><i>🏠 Buy a house</i><i>💐 Wedding</i></div></div>
+    <div class="st" style="background:var(--blue)"><h4>YOUR NEXT INNINGS</h4><p>Build financial freedom for later years</p><div class="chips"><i>🎓 Children’s education</i><i>🌅 Retirement</i></div></div>
+  </div>
+  <div class="banner" style="font-size:17px">⏳ Every immediate goal feels more urgent, so long-term investments keep waiting for “later”.</div>
+  <p class="note">The above is for illustration purposes only and not exhaustive.</p>
+</div></section>
+
+<section class="cream"><div class="wrap reveal">
+  <h2>The earlier you start, <em>the more time you have for your goal</em></h2>
+  <p class="sub" style="margin-bottom:18px">Same goal, same savings rate. The only difference is how much time your money gets to grow.</p>
+  <div class="gbar">Say your goal was ₹10 Cr. Here's how far your monthly surplus would have taken you, depending on when you started.</div>
+  <div class="early" id="early"></div>
+  <p class="note">Illustrative example with assumed income and expense figures. Corpus values are based on month-end history of the NIFTY 500 TRI (dividends reinvested), used as a proxy for equity market returns; an index cannot be invested in directly. All SIPs end in October 2026. Goal of ₹10 Cr is rounded from ₹9.99 Cr; shortfalls are calculated on exact figures. Figures are gross of fund expenses, exit loads and taxes, not inflation-adjusted, and do not represent any JioBlackRock scheme. Past performance may or may not be sustained in future and is not a guarantee of future returns.</p>
+</div></section>
+
+<section><div class="wrap reveal">
+  <span class="tag">The big calls</span>
+  <h2>The big calls, <em>handled for you</em></h2>
+  <p class="sub">What you would do on your own, versus what the Life Cycle Fund does for you.</p>
+  <div class="toggle"><button id="bdiy" onclick="cmp('diy')">Doing it yourself</button><button id="blcf" class="act" onclick="cmp('lcf')">Life Cycle Fund</button></div>
+  <div class="cmp lcf" id="cmpbox">
+    <div class="rowc"><div class="lbl">Choosing</div><div class="val"><span class="mk">✓</span><span data-d="Pick and mix separate funds" data-l="One fund matched to your target year">One fund matched to your target year</span></div></div>
+    <div class="rowc"><div class="lbl">Adjusting the mix</div><div class="val"><span class="mk">✓</span><span data-d="Decide when to move from equity to debt" data-l="The mix shifts automatically">The mix shifts automatically</span></div></div>
+    <div class="rowc"><div class="lbl">Monitoring & rebalancing</div><div class="val"><span class="mk">✓</span><span data-d="Track and rebalance on your own" data-l="Professionals manage it, supported by Aladdin®">Professionals manage it, supported by Aladdin®</span></div></div>
+    <div class="rowc"><div class="lbl">Tax on switches</div><div class="val"><span class="mk">✓</span><span data-d="Switching between funds may trigger capital-gains tax" data-l="Rebalancing within the fund does not create a tax event for you">Rebalancing within the fund does not create a tax event for you</span></div></div>
+  </div>
+  <p class="note">Fund managers make the final investment decisions. Aladdin® is BlackRock’s technology platform, licensed by JioBlackRock AMC. Tax as per current laws; consult your tax adviser.</p>
+</div></section>
+
+<section class="navyb" id="glide"><div class="wrap reveal">
+  <span class="tag">Interactive glide path</span>
+  <h2>The right risk, <em>at the right time, across a lifetime</em></h2>
+  <p class="sub">Drag the slider through the years to see how the fund's allocation ranges change as 2056 approaches.</p>
+  <div class="gp">
+    <div>
+      <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:10px">
+        <div><small style="color:#b9bbd6">YEAR</small><div class="yr" id="gyr">2026</div></div>
+        <div style="text-align:right"><small style="color:#b9bbd6">YEARS TO MATURITY</small><div style="font-size:30px;font-weight:800" id="gleft">30</div><small style="color:#b9bbd6">Illustrative investor age: <b id="gage" style="color:#fff">30</b></small></div>
+      </div>
+      <input type="range" min="2026" max="2056" value="2026" id="gslider">
+      <div class="scale"><span>2026 · High risk</span><span>2056 · Lower risk</span></div>
+      <div class="bandrow"><div class="t"><b>Net equity range</b><b id="v1" style="color:#c9a8ff"></b></div><div class="track"><i id="b1" style="background:linear-gradient(90deg,#5c0fb8,#9b5be8)"></i></div></div>
+      <div class="bandrow"><div class="t"><b>Debt & arbitrage</b><b id="v2" style="color:#9fd0f0"></b></div><div class="track"><i id="b2" style="background:linear-gradient(90deg,#2a88c4,#6fc0ef)"></i></div></div>
+      <div class="bandrow"><div class="t"><b>Gold/silver ETFs or ETCDs, and InvITs</b><b id="v3" style="color:#e6cf9f"></b></div><div class="track"><i id="b3" style="background:linear-gradient(90deg,#c9a25a,#ecd29c)"></i></div></div>
+      <div class="scale"><span>0%</span><span>25%</span><span>50%</span><span>75%</span><span>100%</span></div>
+      <div class="agecalc"><span>🎂 How old will you be in 2056? Enter your age today:</span><input type="number" id="myage" value="30" min="18" max="80"><div class="out">You'll be <b id="age56">60</b> in 2056</div></div>
+    </div>
+    <div>
+      <table class="gtable" id="gtab"><tr><th>Years to maturity</th><th>Net equity</th><th>Debt & arbitrage</th><th>Gold/silver & InvITs</th></tr></table>
+      <p style="font-size:14px;margin-top:14px;color:#c9cbe3">With less than 10 years left, the fund may add up to 50% equity arbitrage while keeping total equity and equity-related exposure at 65–75%.</p>
+    </div>
+  </div>
+  <div class="banner" style="background:var(--gold);color:var(--navy)">The fund follows a predefined glide path, reducing market risk as 2056 approaches.</div>
+  <p class="note">Allocation under normal circumstances, as a % of total assets. *Debt instruments must be rated AA or above and mature before the scheme. Gold ETFs: up to 5% of AUM, subject to regulations. ETCDs: gold or silver only. Illustrative: assume investor starts at 30 and retires at 60 in 2056. Ranges are from the scheme’s SID under normal circumstances. Actual allocation may vary. Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</p>
+</div></section>
+
+<section class="cream" id="assets"><div class="wrap reveal">
+  <span class="tag">Diversified in one fund</span>
+  <h2>The role of each asset <em>in your fund</em></h2>
+  <p class="sub">A mix of asset classes, each with a clear role.</p>
+  <div class="grid g5">
+    <div class="card asset"><div class="ic" style="background:var(--purple)">📈</div><h4 style="color:var(--purple)">Equity</h4><h5>The growth engine</h5><p>Indian companies, for long-term wealth creation. Higher risk, higher potential.</p></div>
+    <div class="card asset"><div class="ic" style="background:var(--navy)">⇄</div><h4>Arbitrage</h4><h5>The low-risk cushion</h5><p>Near maturity: low risk and tax-efficient.</p></div>
+    <div class="card asset"><div class="ic" style="background:var(--blue)">🏛️</div><h4 style="color:var(--blue)">Debt</h4><h5>The stabiliser</h5><p>Government and high-quality bonds that add balance and lower risk.</p></div>
+    <div class="card asset"><div class="ic" style="background:var(--gold)">🪙</div><h4>Gold & silver</h4><h5>The diversifier</h5><p>Through ETFs, without the hassle of storing physical metal.</p></div>
+    <div class="card asset"><div class="ic" style="background:var(--pink)">🛣️</div><h4 style="color:var(--pink)">InvITs</h4><h5>The income booster</h5><p>Infrastructure trusts that can add regular income.</p></div>
+  </div>
+  <div class="banner">The glide path decides how much of each, based on years left to 2056.</div>
+  <p class="note">Investment universe as per the SID. Allocation to gold/silver ETFs, ETCDs and InvITs is 0–10%. Arbitrage may be used near maturity; window to be confirmed against the SID. <span class="tbc">TO CONFIRM</span></p>
+</div></section>
+
+<section><div class="wrap reveal">
+  <span class="tag">Investment process</span>
+  <h2>Multiple asset classes. <em>One evolving portfolio.</em></h2>
+  <p class="sub">A lifecycle framework guides allocation. Each asset class follows a distinct investment approach.</p>
+  <div class="proc">
+    <div class="p1"><small>01</small><h3>Glide path allocations</h3><p>Informed by asset allocation inputs and research from BlackRock group entities.</p></div>
+    <div class="arr">➜</div>
+    <div><div style="background:var(--purple);color:#fff;text-align:center;border-radius:12px;padding:10px;margin-bottom:12px;font-weight:700"><small>02</small> Asset class</div>
+      <div class="ac"><b class="k" style="background:var(--lav);color:var(--purple)">Equity</b><div><h5>Systematic approach</h5><p>Research-led stock selection and portfolio construction within the Nifty 500 universe. May use equity arbitrage closer to maturity.</p></div></div>
+      <div class="ac"><b class="k" style="background:#e3f0fa;color:var(--blue)">Debt</b><div><h5>Assess & select</h5><p>Instruments guided by credit quality, liquidity, interest-rate outlook and residual maturity.</p></div></div>
+      <div class="ac"><b class="k" style="background:#f5e8d0">Commodities / InvITs</b><div><h5>Access gold & silver / InvITs</h5><p>Through ETFs and/or permitted exchange-traded commodity derivatives.</p></div></div></div>
+    <div class="arr">➜</div>
+    <div class="p3"><small>03</small><h3>Integrate, monitor & rebalance</h3><p>Bring exposures together within the glide-path framework.</p><br><p>Monitor continuously and rebalance periodically as considered necessary.</p></div>
+  </div>
+</div></section>
+
+<section class="navyb br"><div class="wrap reveal">
+  <span class="tag">BlackRock expertise</span>
+  <h2>Backed by the pioneers of <em>target-date investing</em></h2>
+  <p class="sub">Who BlackRock is, and why that matters for your retirement savings.</p>
+  <div class="grid g5">
+    <div class="card"><div class="num">#1</div><p>World’s largest asset manager</p></div>
+    <div class="card"><div class="num">$<span class="cnt" data-to="15.5" data-dec="1">0</span>T</div><p>in client assets, as of 30 Sept 2026</p></div>
+    <div class="card"><div class="num"><span class="cnt" data-to="30">0</span>+</div><p>years pioneering target-date funds; first launched in 1993</p></div>
+    <div class="card"><div class="num">$<span class="cnt" data-to="637">0</span>B+</div><p>in U.S. LifePath® assets</p></div>
+    <div class="card"><div class="num">1 in 4</div><p>Fortune 100 companies use LifePath®</p></div>
+  </div>
+  <p style="margin-top:26px;font-size:18px">Over half of BlackRock’s assets are related to retirement. Its LifePath® target-date series brings that experience into a single fund.</p>
+  <div class="steps3">
+    <div><b class="n" style="background:var(--purple)">1</b><b>Pick your year</b><p style="color:#c9cbe3;font-size:14px;margin-top:6px">Select the fund closest to the year you plan to retire.</p></div>
+    <div><b class="n" style="background:var(--pink)">2</b><b>One diversified fund</b><p style="color:#c9cbe3;font-size:14px;margin-top:6px">Professionally diversified across a range of asset classes.</p></div>
+    <div><b class="n" style="background:var(--blue)">3</b><b>Adjusts automatically</b><p style="color:#c9cbe3;font-size:14px;margin-top:6px">The mix gradually turns more conservative as the target year nears.</p></div>
+  </div>
+  <div class="banner" style="background:#0c1a5c;text-align:left;display:flex;gap:16px;align-items:center"><span style="font-size:34px">🧠</span><div><span style="color:var(--gold)">Global experience. Local fund managers.</span><br><span style="font-weight:400;font-size:15px">Portfolio construction is supported by BlackRock’s Aladdin® technology. Fund managers in India make the final investment decisions.</span></div></div>
+  <p class="note">Sources: BlackRock corporate website (About BlackRock; History); BlackRock Q3 2026 results as reported (assets as of 30 Sept 2026); BlackRock LifePath® Index Funds investor guide and platform overview, 2026. LifePath figures are U.S. figures shown as BlackRock group experience, not the terms or performance of JioBlackRock Life Cycle Fund 2056. Aladdin® is BlackRock’s technology platform, licensed by JioBlackRock AMC for portfolio construction.</p>
+</div></section>
+
+<section class="cream" id="details"><div class="wrap reveal">
+  <span class="tag">Scheme details</span>
+  <h2>Scheme details <em>and ways to invest</em></h2>
+  <p class="sub">Your next innings: one fund, three simple steps — match your goal to 2056, invest from ₹500, and let the fund adjust automatically.</p>
+  <div class="sd" style="--c:var(--violet)"><b>NFO period</b><span>Opens: 9 December 2026 &nbsp;·&nbsp; Closes: 23 December 2026</span></div>
+  <div class="sd" style="--c:var(--purple)"><b>Scheme category</b><span>Life Cycle Funds. Open-ended with a scheduled maturity in 2056.</span></div>
+  <div class="sd" style="--c:var(--blue)"><b>Plans and option</b><span>Direct Plan and Regular Plan, both with Growth Option only.</span></div>
+  <div class="sd" style="--c:var(--pink)"><b>Minimum investment</b><span>₹500 for lump sum, switch-in, additional purchase or systematic investment plan (SIP).</span></div>
+  <div class="sd" style="--c:var(--navy)"><b>NFO and ongoing price</b><span>₹10 per unit during the new fund offer. After the offer, prices are based on NAV.</span></div>
+  <div class="sd" style="--c:var(--gold)"><b>Exit load</b><span>Applicable Upto 1 Year: 3%<br>More than 1 year and upto 2 years: 2%<br>More than 2 years and upto 3 years: 1%<br>More than 3 years: Nil</span></div>
+  <div class="sd" style="--c:var(--purple)"><b>Benchmark</b><span>Nifty 500 TRI (70%) + Nifty Composite Debt Index (25%) + Domestic Price of Gold (3%) + Domestic Price of Silver (2%) (AMFI Tier I Benchmark)</span></div>
+  <div class="card" style="margin-top:20px"><b style="color:var(--purple);font-size:18px">Fund managers</b>
+    <div class="fm"><div><i>TK</i>Tanvi Kacheria</div><div><i>SC</i>Sahil Chaudhary</div><div><i>VK</i>Virendra Kumar</div><div><i>AR</i>Arun Ramachandran</div><div><i>VM</i>Vikrant Mehta</div><div><i>SD</i>Siddharth Deb</div></div></div>
+  <p class="note">Please refer to the Scheme Information Document (SID) for more details.</p>
+</div></section>
+
+<section><div class="wrap reveal">
+  <span class="tag">Product labelling</span>
+  <h2>Product labelling <em>and riskometers</em></h2>
+  <div class="card" style="margin:20px 0 30px"><b>This product is suitable for investors who are seeking*</b>
+    <ul style="margin:10px 0 0 20px"><li>Long-term capital appreciation aligned with target year (2056).</li><li>Investment in a portfolio where the asset allocation follows a predefined glide path by investing across asset classes, i.e. Equity, Debt, Commodity and other instruments.</li></ul></div>
+  <div class="grid g2">
+    <div class="rm"><h4>Scheme Riskometer</h4><svg viewBox="-70 0 610 250" class="rmsvg" data-lvl="5"></svg><p>The risk of the scheme is Very High</p></div>
+    <div class="rm"><h4>Benchmark Riskometer</h4><svg viewBox="-70 0 610 250" class="rmsvg" data-lvl="4"></svg><p>The risk of the benchmark is High</p></div>
+  </div>
+  <p class="note">*Investors should consult their financial advisers if in doubt about whether the product is suitable for them. The above product labelling assigned during the New Fund Offer (NFO) is based on an internal assessment of the scheme characteristics or model portfolio and the same may vary post NFO when the actual investments are made.</p>
+</div></section>
+
+<section class="cream" id="faq"><div class="wrap reveal faq">
+  <span class="tag">FAQs</span><h2>Frequently asked <em>questions</em></h2><br>
+  <details><summary>What is a life cycle fund?</summary><p>An open-ended fund with a pre-determined maturity and a glide path for goal-based investing. It starts growth-oriented and gradually becomes more conservative as the target year (2056) nears.</p></details>
+  <details><summary>When is the NFO open?</summary><p>The NFO opens on 9 December 2026 and closes on 23 December 2026.</p></details>
+  <details><summary>Who could consider the 2056 fund?</summary><p>Investors whose goal, such as retirement, is around 2056. You choose the fund whose target year is closest to when you may need the money.</p></details>
+  <details><summary>Can I withdraw before 2056?</summary><p>Yes. There is no lock-in. You can redeem at the applicable NAV on any business day. Exit load: 3% up to 1 year; 2% after 1 year and up to 2 years; 1% after 2 years and up to 3 years; nil after 3 years.</p></details>
+  <details><summary>What is the minimum investment?</summary><p>₹500 for lump sum, switch-in, additional purchase or SIP.</p></details>
+  <details><summary>Do I pay tax when the fund rebalances?</summary><p>Rebalancing within the fund does not create a tax event for you. Gains are taxed when you redeem, as per applicable equity taxation. Tax as per current laws; consult your tax adviser.</p></details>
+  <details><summary>How will my investment be taxed?</summary><p>The fund is taxed like an equity fund, so how long you stay invested decides your tax.<br><b>Held up to 1 year:</b> gains are short-term capital gains, taxed at a flat 20%.<br><b>Held more than 1 year:</b> gains up to ₹1.25 lakh in a financial year are tax-free; gains above ₹1.25 lakh are taxed at 12.5%.<br>Rates are plus 4% cess and surcharge, if any. The ₹1.25 lakh exemption applies across all your equity-oriented gains in the year. Equity taxation is subject to the scheme’s actual allocation. Tax rates are as currently applicable and may change. Please consult your tax adviser.</p></details>
+</div></section>
+
+<section class="navyb" id="invest" style="text-align:center"><div class="wrap reveal">
+  <h2>Your Life. <em>Your Timeline.</em></h2>
+  <p class="sub" style="margin:10px auto 30px">No need to switch funds as you age. One fund, all the way to 2056.</p>
+  <a class="btn btn-gold" href="#lead">Invest in NFO →</a> &nbsp; <a class="btn btn-line" href="#">Download SID / KIM</a> &nbsp; <a class="btn btn-line" href="#">Download presentation</a>
+</div></section>
+
+<footer><div class="wrap">
+  <p><b>Disclaimer:</b> This document is for informational purposes only and does not constitute investment advice or constitute an offer or solicitation to sell or buy any securities. The views expressed herein are based on internal data, publicly available information and other sources believed to be reliable. There is no assurance that any investment strategy or Scheme will achieve its objectives or avoid losses. Certain statements may contain forward-looking information; actual results may differ materially due to various risks and uncertainties. Past performance of the sponsors, asset management company or any Scheme of the fund does not guarantee or indicate future results/returns. Neither the AMC, Trustee Company, sponsors or its affiliates nor any person connected with them shall accept any liability arising from the use of this information. Investors are advised to read all scheme-related documents carefully before investing. Investment in mutual funds involves risks, including the possible loss of principal.</p><br>
+  <p>Jio BlackRock Mutual Fund, SEBI Registration No. MF/085/25/11.</p><br>
+  <p><b>Mutual Fund investments are subject to market risks, read all scheme related documents carefully.</b></p>
+</div></footer>
+
+<div class="sticky" id="sticky"><div class="wrap"><span><b style="color:var(--gold)">NFO</b> · JioBlackRock Life Cycle Fund 2056 · 9–23 Dec 2026 · Start from ₹500</span><a class="btn btn-gold" href="#lead">Invest in NFO →</a></div></div>
+
+<script>
+const NFO_OPEN="2026-12-09T00:00:00+05:30", NFO_CLOSE="2026-12-23T23:59:59+05:30"; // cut-off times TO CONFIRM
+function tick(){const now=new Date(),o=new Date(NFO_OPEN),c=new Date(NFO_CLOSE);let t,l;
+ if(now<o){t=o;l='NFO OPENS IN';}else if(now<c){t=c;l='NFO CLOSES IN';}else{t=now;l='NFO HAS CLOSED';}
+ cdLabel.textContent=l;const d=Math.max(t-now,0),p=n=>String(n).padStart(2,'0');
+ cd.textContent=p(Math.floor(d/864e5));ch.textContent=p(Math.floor(d/36e5)%24);cm.textContent=p(Math.floor(d/6e4)%60);cs.textContent=p(Math.floor(d/1e3)%60);}
+tick();setInterval(tick,1000);
+
+/* ===== LEAD FORM (demo mode: replace TODO functions with real APIs) ===== */
+const DEMO_EXISTING_PANS=['ABCDE1234F','AAAPL1234C'];
+async function apiCheckPan(pan){await new Promise(r=>setTimeout(r,700));return DEMO_EXISTING_PANS.includes(pan)?{exists:true,maskedMobile:'XXXXXX4321'}:{exists:false};} // TODO
+async function apiSendOtp(){await new Promise(r=>setTimeout(r,400));return true;} // TODO
+async function apiVerifyOtp(otp){await new Promise(r=>setTimeout(r,600));return /^\d{6}$/.test(otp);} // TODO
+const REDIRECT_URL='#'; // TODO
+const RX={pan:/^[A-Z]{5}[0-9]{4}[A-Z]$/,name:/^[A-Za-z][A-Za-z .']{1,}$/,email:/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/,mob:/^[6-9]\d{9}$/};
+const el=id=>document.getElementById(id);let mode='pan',lastPan='',timerId=null;
+for(let i=0;i<6;i++){const b=document.createElement('input');b.maxLength=1;b.inputMode='numeric';el('otp').appendChild(b);}
+const otpBoxes=[...el('otp').querySelectorAll('input')];
+otpBoxes.forEach((b,i)=>{b.addEventListener('input',()=>{b.value=b.value.replace(/\D/g,'');if(b.value&&i<5)otpBoxes[i+1].focus();el('otp').classList.remove('err');el('otpMsg').textContent='';refresh();});
+ b.addEventListener('keydown',e=>{if(e.key==='Backspace'&&!b.value&&i>0)otpBoxes[i-1].focus();});
+ b.addEventListener('paste',e=>{const t=(e.clipboardData.getData('text')||'').replace(/\D/g,'').slice(0,6);if(!t)return;e.preventDefault();t.split('').forEach((c,k)=>otpBoxes[k]&&(otpBoxes[k].value=c));otpBoxes[Math.min(t.length,5)].focus();refresh();});});
+const otpVal=()=>otpBoxes.map(b=>b.value).join('');
+function setStep(n){['s1','s2','s3'].forEach((s,i)=>el(s).classList.toggle('on',i<n));}
+function show(id,on){el(id).classList.toggle('show',on);}
+function setCta(t,en){const c=el('cta');c.textContent=t;c.disabled=!en;c.classList.toggle('on',en);}
+function fieldState(f,ok,msg){f.classList.toggle('ok',ok===true);f.classList.toggle('err',ok===false);const m=f.querySelector('.msg');if(m)m.textContent=msg||'';}
+function refresh(){if(mode==='pan')setCta('CONTINUE',false);else if(mode==='new')setCta('CONTINUE',RX.name.test(el('nm').value.trim())&&RX.email.test(el('em').value.trim())&&RX.mob.test(el('mb').value));else if(mode==='otp')setCta('VERIFY & CONTINUE',otpVal().length===6);}
+const pan=el('pan');
+pan.addEventListener('input',()=>{pan.value=pan.value.toUpperCase().replace(/[^A-Z0-9]/g,'');fieldState(el('fPan'),null,'');});
+pan.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();pan.blur();}});
+pan.addEventListener('blur',async()=>{const v=pan.value;
+ if(!v){fieldState(el('fPan'),false,'Please enter your PAN');return;}
+ if(!RX.pan.test(v)){fieldState(el('fPan'),false,'Please enter a valid 10-character PAN (e.g. ABCDE1234F)');return;}
+ if(v===lastPan)return;lastPan=v;fieldState(el('fPan'),true,'');
+ el('panStat').innerHTML='<span class="spin"></span>Checking your details…';pan.readOnly=true;
+ const res=await apiCheckPan(v);el('panStat').textContent='';el('editPan').style.display='block';setStep(2);
+ if(res.exists)startOtp('Welcome back! We’ve sent a 6-digit OTP to your mobile number registered with this PAN ('+res.maskedMobile+').');
+ else{mode='new';show('stepNew',true);show('stepOtp',false);setTimeout(()=>el('nm').focus(),50);refresh();}});
+el('editPan').onclick=()=>{mode='pan';lastPan='';pan.readOnly=false;el('editPan').style.display='none';show('stepOtp',false);show('stepNew',false);['nm','em','mb'].forEach(i=>el(i).readOnly=false);otpBoxes.forEach(b=>b.value='');clearInterval(timerId);setStep(1);refresh();pan.focus();};
+[['nm','fName','name','Please enter your full name'],['em','fEmail','email','Please enter a valid email ID'],['mb','fMob','mob','Please enter a valid 10-digit mobile number']].forEach(([id,f,rx,msg])=>{const i=el(id);
+ i.addEventListener('input',()=>{if(id==='mb')i.value=i.value.replace(/\D/g,'');fieldState(el(f),RX[rx].test(i.value.trim())?true:null,'');refresh();});
+ i.addEventListener('blur',()=>{if(!RX[rx].test(i.value.trim()))fieldState(el(f),false,msg);});});
+async function startOtp(info){mode='otp';show('stepOtp',true);el('otpInfo').textContent=info;otpBoxes.forEach(b=>b.value='');setTimeout(()=>otpBoxes[0].focus(),50);refresh();await apiSendOtp();runTimer();}
+function runTimer(){let s=30;el('resend').disabled=true;clearInterval(timerId);el('otpTimer').textContent='Resend OTP in 00:30';
+ timerId=setInterval(()=>{s--;el('otpTimer').textContent=s>0?'Resend OTP in 00:'+String(s).padStart(2,'0'):'Didn’t receive the OTP?';if(s<=0){clearInterval(timerId);el('resend').disabled=false;}},1000);}
+el('resend').onclick=async()=>{await apiSendOtp();otpBoxes.forEach(b=>b.value='');otpBoxes[0].focus();runTimer();refresh();};
+el('lead').addEventListener('submit',async e=>{e.preventDefault();if(el('cta').disabled)return;
+ if(mode==='new'){['nm','em','mb'].forEach(i=>el(i).readOnly=true);startOtp('Almost there! Enter the 6-digit OTP sent to +91 XXXXXX'+el('mb').value.slice(-4)+' to verify your mobile number.');show('stepNew',false);}
+ else if(mode==='otp'){setCta('VERIFYING…',false);const ok=await apiVerifyOtp(otpVal());
+  if(!ok){el('otp').classList.add('err');el('otpMsg').textContent='Incorrect OTP. Please try again.';refresh();return;}
+  clearInterval(timerId);mode='done';setStep(3);el('formBody').style.display='none';el('cta').style.display='none';el('tnc').style.display='none';show('stepDone',true);
+  setTimeout(()=>{if(REDIRECT_URL!=='#')location.href=REDIRECT_URL;},2200);}});
+refresh();
+
+/* ===== illustrated avatars: young / middle-aged / older ===== */
+const SK='#e3ac82',SKD='#c98f63';
+function face(shirt,extra,hair,beard,mouth,glasses){return `<svg viewBox="0 0 100 100">
+<path d="M10 100 C12 79 30 71 50 71 C70 71 88 79 90 100Z" fill="${shirt}"/>${extra}
+<rect x="43" y="57" width="14" height="16" rx="5" fill="${SKD}"/>
+<circle cx="31.5" cy="46" r="4.3" fill="${SKD}"/><circle cx="68.5" cy="46" r="4.3" fill="${SKD}"/>
+<ellipse cx="50" cy="44" rx="18" ry="21" fill="${SK}"/>${hair}${beard}
+<path d="M40 38 Q44 36 47.5 38 M52.5 38 Q56 36 60 38" stroke="#3a2618" stroke-width="1.9" fill="none" stroke-linecap="round"/>
+<circle cx="43.5" cy="43.5" r="1.9" fill="#2b1d14"/><circle cx="56.5" cy="43.5" r="1.9" fill="#2b1d14"/>
+<path d="M48.5 46 Q50 50 51.5 46" stroke="${SKD}" stroke-width="1.4" fill="none"/>${mouth}${glasses||''}</svg>`;}
+const SMILE='<path d="M43.5 53.5 Q50 59 56.5 53.5" stroke="#8a3f30" stroke-width="1.9" fill="none" stroke-linecap="round"/>';
+const AV=[
+ // young (early career): thick dark hair with quiff, clean-shaven, navy crew-neck
+ face('#1d2f6f','<path d="M41 71 Q50 78 59 71" stroke="#14214f" stroke-width="3" fill="none"/>',
+  '<path d="M31 43 C29 23 41 15 53 16 C66 17 72 27 69 43 C67 34 62 29 54 28 C46 27 38 31 31 43Z" fill="#1f1611"/><path d="M42 21 C49 11 63 12 66 22 C58 18 50 19 42 21Z" fill="#1f1611"/>',
+  '',SMILE),
+ // middle-aged (growing responsibilities): neat short hair, trimmed beard, light-blue collared shirt
+ face('#8fbbe3','<path d="M40 71 L50 83 L60 71 L57 69 L50 77 L43 69Z" fill="#fff"/><line x1="50" y1="83" x2="50" y2="100" stroke="#6f9ccb" stroke-width="1.2"/>',
+  '<path d="M31 42 C30 25 41 19 51 19 C63 19 71 26 69 42 C67 33 61 29 51 29 C42 29 35 33 31 42Z" fill="#2a1d15"/>',
+  '<path d="M32 45 C33 61 42 67 50 67 C58 67 67 61 68 45 C66 54 61 57.5 50 57.5 C39 57.5 34 54 32 45Z" fill="#2a1d15"/><path d="M42.5 52.5 Q50 50 57.5 52.5 Q50 54.5 42.5 52.5Z" fill="#2a1d15"/>',
+  '<path d="M44.5 55 Q50 58.5 55.5 55" stroke="#f5ebe2" stroke-width="1.8" fill="none" stroke-linecap="round"/>'),
+ // older (peak commitments): grey receding hair, grey beard, glasses, blazer + tie
+ face('#1b1f3b','<path d="M40 71 L50 85 L60 71Z" fill="#fff"/><path d="M48 75 L52 75 L53.5 92 L50 96 L46.5 92Z" fill="#7a1f3d"/><path d="M40 71 L46.5 91 L35 79Z M60 71 L53.5 91 L65 79Z" fill="#2c3366"/>',
+  '<path d="M31 44 C29 30 36 22 50 22 C64 22 71 30 69 44 C67 37 64 33 61 31 C56 29 44 29 39 31 C36 33 33 37 31 44Z" fill="#b8b8bc"/>',
+  '<path d="M32 46 C33 62 42 67 50 67 C58 67 67 62 68 46 C66 55 61 58 50 58 C39 58 34 55 32 46Z" fill="#d2d2d6"/><path d="M42 52.5 Q50 49.5 58 52.5 Q50 55 42 52.5Z" fill="#d2d2d6"/>',
+  '<path d="M44.5 55.8 Q50 58.8 55.5 55.8" stroke="#8a3f30" stroke-width="1.8" fill="none" stroke-linecap="round"/>',
+  '<g fill="none" stroke="#1a1a1a" stroke-width="1.6"><rect x="37.5" y="39.5" width="11" height="8" rx="3"/><rect x="51.5" y="39.5" width="11" height="8" rx="3"/><path d="M48.5 42.5 L51.5 42.5 M37.5 42 L32.5 41 M62.5 42 L67.5 41"/></g>')
+];
+
+/* start early columns */
+const E=[['var(--purple)','30','Early career','₹50,000','₹30,000','₹20,000','₹10 Cr','Goal reached','#2e8b3a',100,'₹20,000','40','#e4d8f5'],
+ ['var(--blue)','20','Growing responsibilities','₹1,00,000','₹60,000','₹40,000','₹3.76 Cr','62.3% shortfall','#c0392b',37.7,'₹1,06,214','106','#dfe5e9'],
+ ['var(--pink)','10','Peak commitments','₹2,00,000','₹1,20,000','₹80,000','₹1.78 Cr','82.1% shortfall','#c0392b',17.9,'₹4,48,081','224','#f6dbe9']];
+early.innerHTML=E.map((x,i)=>(i?'<div class="chev">›</div>':'')+`<div class="ec" style="--c:${x[0]}">
+ <div class="eh"><div class="av">${AV[i]}</div><div><b class="et">Started ${x[1]} years ago</b><span>${x[2]}</span></div></div>
+ <table class="etab"><tr><td>Monthly income</td><td>${x[3]}</td></tr><tr><td>Expenses</td><td>${x[4]}</td></tr><tr class="hl"><td>Left for Monthly SIP</td><td>${x[5]}</td></tr></table>
+ <p class="eg">${x[5]} × ${x[1]} yrs grows to</p>
+ <div class="ev"><b>${x[6]}</b><b style="color:${x[8]}">${x[7]}</b></div>
+ <div class="eb" style="background:${x[12]}"><i data-w="${x[9]}"></i></div>
+ <div class="ebox">Monthly SIP to reach the goal: <b style="color:${x[8]}">${x[10]}</b><br><b style="color:${x[8]}">That's ${x[11]}% of your income.</b></div></div>`).join('');
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('in');
+ t.querySelectorAll('.cnt').forEach(c=>{if(c.done)return;c.done=1;const to=+c.dataset.to,dec=+(c.dataset.dec||0);let s=null;const st=ts=>{s=s||ts;const k=Math.min((ts-s)/1400,1);c.textContent=(to*k).toFixed(dec);if(k<1)requestAnimationFrame(st);};requestAnimationFrame(st);});
+ t.querySelectorAll('.eb i').forEach(b=>b.style.width=b.dataset.w+'%');}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(r=>io.observe(r));
+
+function cmp(m){const b=cmpbox;b.className='cmp '+m;bdiy.classList.toggle('act',m=='diy');blcf.classList.toggle('act',m=='lcf');
+ b.querySelectorAll('[data-d]').forEach(s=>s.textContent=s.dataset[m=='diy'?'d':'l']);b.querySelectorAll('.mk').forEach(k=>k.textContent=m=='diy'?'✕':'✓');}
+
+const G=[{y:'15–30 years',a:'Age 30–45',min:15,e:[65,95],d:[5,25],g:[0,10]},{y:'10–15 years',a:'Age 45–50',min:10,e:[65,80],d:[5,25],g:[0,10]},
+ {y:'5–10 years',a:'Age 50–55',min:5,e:[50,65],d:[5,25],g:[0,10]},{y:'3–5 years',a:'Age 55–57',min:3,e:[35,50],d:[25,50],g:[0,10]},
+ {y:'1–3 years',a:'Age 57–59',min:1,e:[20,35],d:[25,65],g:[0,10],s:'*'},{y:'Less than 1 year',a:'Age 59–60',min:0,e:[5,20],d:[25,65],g:[0,10],s:'*'}];
+G.forEach((r,i)=>gtab.insertAdjacentHTML('beforeend',`<tr id="gr${i}"><td><b>${r.y}</b><br><small>${r.a}</small></td><td>${r.e[0]}–${r.e[1]}%</td><td>${r.d[0]}–${r.d[1]}%${r.s||''}</td><td>${r.g[0]}–${r.g[1]}%</td></tr>`));
+function setBand(b,v,r,s){b.style.left=r[0]+'%';b.style.width=(r[1]-r[0])+'%';v.textContent=r[0]+'–'+r[1]+'%'+(s||'');}
+function glide(){const yr=+gslider.value,left=2056-yr;gyr.textContent=yr;gleft.textContent=left;gage.textContent=30+(yr-2026);
+ const i=G.findIndex(r=>left>=r.min),r=G[i];setBand(b1,v1,r.e);setBand(b2,v2,r.d,r.s);setBand(b3,v3,r.g);G.forEach((_,k)=>el('gr'+k).classList.toggle('hl',k==i));}
+gslider.oninput=glide;glide();
+myage.oninput=()=>{age56.textContent=(+myage.value||0)+(2056-new Date().getFullYear());};myage.oninput();
+
+/* ===== static riskometers (labels placed so they never overlap) ===== */
+const segs=['#1aa04a','#8dc63f','#f3ec3a','#c8902e','#f7931e','#ed1c24'];
+const labs=['Low Risk','Low to Moderate Risk','Moderate Risk','Moderately High Risk','High Risk','Very High Risk'];
+/* fixed label positions [x, y, anchor] for viewBox -70..540 x 0..250, gauge centre (235,185) */
+const LP=[[78,150,'end'],[112,80,'end'],[200,34,'end'],[270,34,'start'],[358,80,'start'],[392,150,'start']];
+document.querySelectorAll('.rmsvg').forEach(s=>{const cx=235,cy=185,R=140,r=88,g=0.03,lvl=+s.dataset.lvl;let h='';
+ const P=(rad,a)=>[(cx+rad*Math.cos(a)).toFixed(1),(cy+rad*Math.sin(a)).toFixed(1)];
+ segs.forEach((c,i)=>{const a0=Math.PI+i*Math.PI/6+g,a1=Math.PI+(i+1)*Math.PI/6-g;
+  const [x0,y0]=P(R,a0),[x1,y1]=P(R,a1),[x2,y2]=P(r,a1),[x3,y3]=P(r,a0);
+  h+=`<path d="M${x0} ${y0} A${R} ${R} 0 0 1 ${x1} ${y1} L${x2} ${y2} A${r} ${r} 0 0 0 ${x3} ${y3}Z" fill="${c}"/>`;
+  h+=`<text x="${LP[i][0]}" y="${LP[i][1]}" font-size="13" font-weight="700" font-family="Calibri,Arial" fill="#000" text-anchor="${LP[i][2]}">${labs[i]}</text>`;});
+ const a=Math.PI+(lvl+.5)*Math.PI/6,[tx,ty]=P(120,a),[b1x,b1y]=P(8,a-Math.PI/2),[b2x,b2y]=P(8,a+Math.PI/2);
+ h+=`<path d="M${b1x} ${b1y} L${tx} ${ty} L${b2x} ${b2y}Z" fill="#000"/><circle cx="${cx}" cy="${cy}" r="20" fill="#000"/><circle cx="${cx}" cy="${cy}" r="13" fill="#fff"/><circle cx="${cx}" cy="${cy}" r="8" fill="#000"/>
+ <rect x="85" y="214" width="300" height="28" rx="4" fill="#000"/><text x="235" y="233" fill="#fff" font-size="14" font-weight="700" text-anchor="middle" font-family="Calibri,Arial">RISKOMETER</text>`;
+ s.innerHTML=h;});
+
+addEventListener('scroll',()=>sticky.classList.toggle('show',scrollY>600));
+</script>
+</body>
+</html>
